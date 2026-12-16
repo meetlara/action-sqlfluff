@@ -1,2 +1,3 @@
 dbt-bigquery>=1.5,<1.6
 dbt-core>=1.5,<1.6
+urllib3>=2.8.1 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
